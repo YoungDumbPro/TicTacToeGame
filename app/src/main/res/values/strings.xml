@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TicTacToe Go</string>
+    <string name="heading">TicTacToe Go</string>
+    <string name="status_o_turn">O\'s Turn - Tap to play</string>
+    <string name="status_x_turn">X\'s Turn - Tap to play</string>
+    <string name="status_o_win">O won!</string>
+    <string name="status_x_win">X won!</string>
+    <string name="status_draw">Match Draw</string>
+    <string name="reset_button">Reset Game</string>
+    <string name="gridDescription">This is the bakgroung grid used for tic tac toe game.</string>
+    <string name="Oimage">This is O image.</string>
+    <string name="Ximage">This is X image</string>
+</resources>
